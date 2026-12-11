@@ -7,7 +7,13 @@
 #Copyright (c) 2013-2018, The Linux Foundation. All rights reserved.
 #
 
-service thermal-engine /vendor/bin/thermal-engine
+# xpeng 6.6 thermal profiles (6.6/port-notes/power/THERMAL-PROFILES-6.6.md): the engine runs the ACTIVE profile,
+# vendor.xpeng.thermal_active (cool | balanced | performance | gaming, enum in odm_property_contexts). It follows the
+# user's default, persist.vendor.xpeng.thermal_profile (copied below whenever that changes, also when persistent
+# properties load, before class main), and org.xpeng.parts sets it while an app with its own profile is in the
+# foreground (Settings > Battery > Thermal profile > Per-app profiles). init expands the property when the service
+# starts.
+service thermal-engine /vendor/bin/thermal-engine -c /vendor/etc/thermal-engine-xpeng-${vendor.xpeng.thermal_active:-balanced}.conf
 	class main
 	user root
 	group root system oem_2907
@@ -22,3 +28,16 @@ on property:sys.boot_completed=1
 on property:vendor.thermal.mode=*
 	stop thermal-engine
 	start thermal-engine
+
+# xpeng: the default profile becomes the active one (no app with its own profile is in front when the user changes
+# the default: the change is made in org.xpeng.parts itself).
+on property:persist.vendor.xpeng.thermal_profile=*
+	setprop vendor.xpeng.thermal_active ${persist.vendor.xpeng.thermal_profile}
+
+# xpeng: the stock restart at boot completion (moved here from the sys.boot_completed action, which sets
+# vendor.boot_completed) and a restart on its new config whenever the active profile changes after that. Never
+# before boot completion: persistent properties load before class main starts, and the engine must not start
+# earlier than stock. The active profile always has a value by then (default balanced in /vendor/build.prop, copied
+# above): "*" in a second condition needs one.
+on property:vendor.boot_completed=1 && property:vendor.xpeng.thermal_active=*
+	restart thermal-engine
