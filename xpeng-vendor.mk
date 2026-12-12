@@ -4302,3 +4302,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
+
+# Dependencies of the Adreno 762.43 app profiles library.
+PRODUCT_PACKAGES += \
+    libqspm-mem-utils-vendor \
+    vendor.qti.qspmhal-V1-ndk
