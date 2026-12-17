@@ -3560,6 +3560,7 @@ PRODUCT_PACKAGES += \
     libacdbrtac \
     libadiertac \
     libadreno_app_profiles \
+    libadreno_compiler_cl \
     libadreno_utils \
     libadsprpc \
     libaudcal \
@@ -3586,6 +3587,7 @@ PRODUCT_PACKAGES += \
     libgcs-osal \
     libgcs \
     libgpudataproducer \
+    libgsc \
     libgsl \
     libidl \
     libkcl \
@@ -4286,11 +4288,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
-
-# Dependencies of the Adreno 762.43 app profiles library.
-PRODUCT_PACKAGES += \
-    libqspm-mem-utils-vendor \
-    vendor.qti.qspmhal-V1-ndk
 
 PRODUCT_COPY_FILES += \
     vendor/motorola/xpeng/proprietary/vendor/etc/init/vendor.qti.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2@1.0-service.rc
