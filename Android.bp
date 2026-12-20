@@ -11838,6 +11838,9 @@ cc_prebuilt_library_shared {
     strip: {
         none: true,
     },
+    // Links libgui_vendor (hardware/lineage/compat), an empty library that only depends on
+    // libgui, so check_elf can't see the libgui symbols the blob uses (bufferqueue 1.0 H2B).
+    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
