@@ -8329,8 +8329,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-}
-
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.alarm@1.0-impl",
     owner: "motorola",
@@ -14295,8 +14293,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-}
-
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.alarm@1.0",
     owner: "motorola",
@@ -17438,8 +17434,6 @@ prebuilt_etc_xml {
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
-}
-
 }
 
 cc_prebuilt_binary {
