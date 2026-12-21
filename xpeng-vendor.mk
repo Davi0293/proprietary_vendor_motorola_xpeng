@@ -3729,7 +3729,6 @@ PRODUCT_PACKAGES += \
     com.dsi.ant@1.0-impl \
     com.qti.chi.override \
     fingerprint.goodix.default \
-    vendor.qti.gnss@4.2-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.eid@1.0-impl \
     vendor.qti.hardware.fm@1.0-impl \
@@ -3914,7 +3913,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factory@2.3_vendor \
     vendor.qti.data.mwqem@1.0_vendor \
     vendor.qti.data.slm@1.0_vendor \
-    vendor.qti.gnss@4.2-service \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
@@ -4050,7 +4048,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm-V1.0-java \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     vendor.qti.diag.hal.service.xml \
-    vendor.qti.gnss@4.2-service.xml \
     adpl \
     cnd \
     diag-router \

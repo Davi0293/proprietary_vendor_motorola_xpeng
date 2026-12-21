@@ -1,5 +1,0 @@
-<!-- Emptied: AOSPA's gps-legacy component ships the GNSS HAL (vendor.qti.gnss@4.3-service.xml and its
-     4.3 impl/service). Two fragments both declaring android.hardware.gnss@1.0::IGnss/gnss_vendor
-     make VINTF fail. Drop this module (and the 4.2 impl/service) at the next regeneration. -->
-<manifest version="1.0" type="device">
-</manifest>
