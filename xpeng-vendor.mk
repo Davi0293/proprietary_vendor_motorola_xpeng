@@ -4202,3 +4202,28 @@ PRODUCT_PACKAGES += \
     wfdvndservice \
     wifidisplayhalservice \
     qti.video.utils.videobufferlayout
+
+PRODUCT_COPY_FILES += \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_1.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_2.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_3.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_4.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_4.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_5.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_5.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/dolby/dax-moto_6.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-moto_6.xml \
+    vendor/motorola/xpeng/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc
+
+PRODUCT_PACKAGES += \
+    dms-service.xml \
+    libdapparamstorage \
+    libdeccfg \
+    libdlbdsservice \
+    libdlbpreg \
+    libdlbvol \
+    libdmshal \
+    libswdap \
+    libswgamedap \
+    vendor.dolby.dms-V1-ndk \
+    vendor.dolby.dms.service \
+    vendor.dolby.hardware.dms@2.0 \
+    vendor.dolby.hardware.dms@2.1
